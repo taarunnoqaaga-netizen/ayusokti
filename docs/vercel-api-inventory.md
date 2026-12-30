@@ -28,3 +28,8 @@ node tests/route-smoke.mjs
 ## Limits
 
 The source bytes for `home.js`, `product-verify.js`, `verify.js` and `verify-link.js` were clipped by the Vercel file-content connector. The repository now contains working reconstructions validated against production output and backend contracts, not claims that those four files are byte-for-byte originals. The archived homepage is a rendered snapshot; it does not recover the original authoring source or build pipeline.
+
+
+## Legacy homepage upstream
+
+The current homepage proxy fetches `https://luxiva-website-ldze37r4n-taarunnoqaaga-5433.vercel.app/`. That origin was identified as deployment `dpl_5nqx1eqfTc8rMzV7yuCVv56UaXMy`. Its source tree contained only `src/api/home.js`, `src/vercel.json` and the generated `out/api/home` function. The upstream Vercel routing file is archived as `archive/upstream-vercel.json`; the rendered upstream HTML is archived as `archive/upstream-home.html.gz`. Its source `home.js` was also clipped by the file-content connector, so no additional original front-end source was available there.
