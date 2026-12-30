@@ -1,0 +1,8 @@
+# Local recovery downloads and secrets
+restored-assets/
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.py[cod]
