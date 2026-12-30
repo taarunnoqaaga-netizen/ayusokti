@@ -1,0 +1,265 @@
+{
+  "buckets": [
+    {
+      "id": "site-assets",
+      "name": "site-assets",
+      "public": true,
+      "file_size_limit": 104857600,
+      "allowed_mime_types": [
+        "video/mp4",
+        "video/webm",
+        "video/quicktime",
+        "image/jpeg",
+        "image/png",
+        "image/webp",
+        "image/gif",
+        "image/avif",
+        "image/heic",
+        "image/heif",
+        "image/x-icon",
+        "image/vnd.microsoft.icon"
+      ]
+    },
+    {
+      "id": "support-chat",
+      "name": "support-chat",
+      "public": false,
+      "file_size_limit": 20971520,
+      "allowed_mime_types": [
+        "image/jpeg",
+        "image/png",
+        "image/webp",
+        "image/gif",
+        "application/pdf",
+        "text/plain",
+        "application/zip",
+        "application/msword",
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "application/vnd.ms-excel",
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      ]
+    }
+  ],
+  "captured_at": "2026-12-30",
+  "project_ref": "tguzbulfnppqfwrqxgpg",
+  "public_objects": [
+    {
+      "path": "content/08ad8c64-3d74-4ecd-b744-3b728c56ac0f.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-11-29T09:30:42.993167+00:00",
+      "size_bytes": 41813
+    },
+    {
+      "path": "content/0aa7deab-4cc0-46c7-ab32-b9ad00869512.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-11-25T11:19:10.409458+00:00",
+      "size_bytes": 361836
+    },
+    {
+      "path": "content/130b0e21-52fd-4aa4-8e4a-4faec061de0d.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-12-07T09:47:22.122543+00:00",
+      "size_bytes": 382955
+    },
+    {
+      "path": "content/1a38b3d4-5ba4-40c0-8bb1-8a8c52d7c41c.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-11-25T20:00:09.909282+00:00",
+      "size_bytes": 25926
+    },
+    {
+      "path": "content/1a74f2ed-a94b-4cd3-90a8-c531a7079aed.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-11-29T09:29:09.807719+00:00",
+      "size_bytes": 152664
+    },
+    {
+      "path": "content/4f56acb3-305b-47d0-8fa4-51b8c86229a7.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-11-29T09:29:32.967802+00:00",
+      "size_bytes": 152664
+    },
+    {
+      "path": "content/52c490f8-688d-45eb-a5f9-66ffd8235a1b.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-12-07T09:46:32.953597+00:00",
+      "size_bytes": 45279
+    },
+    {
+      "path": "content/52eb9f22-8997-47b6-9d58-1e22aeae479a.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-12-07T09:46:48.795125+00:00",
+      "size_bytes": 483259
+    },
+    {
+      "path": "content/53097761-e4c2-4ca3-a4a5-61830ec923d9.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-11-29T09:39:30.521652+00:00",
+      "size_bytes": 190113
+    },
+    {
+      "path": "content/594e75d0-d4e7-4f16-b0a2-3fc9947cfdcd.png",
+      "bucket": "site-assets",
+      "mime_type": "image/png",
+      "created_at": "2026-11-25T21:25:49.056693+00:00",
+      "size_bytes": 1300924
+    },
+    {
+      "path": "content/5cea786a-e6f4-4d82-abec-aaa4803d0a2d.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-11-29T09:32:13.736214+00:00",
+      "size_bytes": 73149
+    },
+    {
+      "path": "content/62e5c073-b441-4502-a38f-c1d70eb24806.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-11-29T09:32:26.145793+00:00",
+      "size_bytes": 85885
+    },
+    {
+      "path": "content/6497e721-3339-4fa0-9d20-506be5008bee.png",
+      "bucket": "site-assets",
+      "mime_type": "image/png",
+      "created_at": "2026-11-25T11:40:55.596108+00:00",
+      "size_bytes": 1880783
+    },
+    {
+      "path": "content/751d9cfa-003e-4e4a-aee7-51c3cb4f4ae2.png",
+      "bucket": "site-assets",
+      "mime_type": "image/png",
+      "created_at": "2026-11-24T22:05:20.673928+00:00",
+      "size_bytes": 1058117
+    },
+    {
+      "path": "content/84c061e0-fa80-460f-a677-05d097e9c53e.png",
+      "bucket": "site-assets",
+      "mime_type": "image/png",
+      "created_at": "2026-11-24T22:05:26.937318+00:00",
+      "size_bytes": 1058117
+    },
+    {
+      "path": "content/8e571e3d-6047-4f0d-9332-4212b3dbd4f2.png",
+      "bucket": "site-assets",
+      "mime_type": "image/png",
+      "created_at": "2026-11-25T11:15:13.996348+00:00",
+      "size_bytes": 1926678
+    },
+    {
+      "path": "content/8f38add3-4063-4f5a-be0f-8ad60f8f1971.png",
+      "bucket": "site-assets",
+      "mime_type": "image/png",
+      "created_at": "2026-11-25T11:41:02.540907+00:00",
+      "size_bytes": 1873423
+    },
+    {
+      "path": "content/8f6d3a60-6e56-4729-ac98-c72fd7ef1683.png",
+      "bucket": "site-assets",
+      "mime_type": "image/png",
+      "created_at": "2026-11-25T11:39:02.868078+00:00",
+      "size_bytes": 1873423
+    },
+    {
+      "path": "content/9a1f9142-3ecf-447d-84fc-84160eb9be3c.png",
+      "bucket": "site-assets",
+      "mime_type": "image/png",
+      "created_at": "2026-11-25T21:25:42.495804+00:00",
+      "size_bytes": 1300924
+    },
+    {
+      "path": "content/9a8987ea-60e1-4f0f-b509-74ad7b675b24.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-11-29T09:31:38.392797+00:00",
+      "size_bytes": 100806
+    },
+    {
+      "path": "content/b12183ff-e7af-400a-b950-43687ade3a45.mp4",
+      "bucket": "site-assets",
+      "mime_type": "video/mp4",
+      "created_at": "2026-11-24T22:05:51.007499+00:00",
+      "size_bytes": 9522722
+    },
+    {
+      "path": "content/bb2947f1-5d13-4a06-9e08-55a81850a077.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-11-29T09:31:02.10743+00:00",
+      "size_bytes": 107518
+    },
+    {
+      "path": "content/c1a7281d-6a4a-4db1-99da-51ee7dc9314a.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-11-29T09:31:44.755127+00:00",
+      "size_bytes": 100806
+    },
+    {
+      "path": "content/ce4682ab-438d-4c35-8b50-918849f1cbcc.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-11-29T09:38:59.071104+00:00",
+      "size_bytes": 100480
+    },
+    {
+      "path": "content/d857992a-b7f9-4f0a-89e1-e740816dabad.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-12-07T09:46:19.254984+00:00",
+      "size_bytes": 10906
+    },
+    {
+      "path": "content/da27e08e-6a67-4a7f-aca5-d58917190f75.mp4",
+      "bucket": "site-assets",
+      "mime_type": "video/mp4",
+      "created_at": "2026-11-24T22:08:45.722094+00:00",
+      "size_bytes": 13213985
+    },
+    {
+      "path": "content/e0909b09-3972-4604-ab2c-f08f62f5e6be.png",
+      "bucket": "site-assets",
+      "mime_type": "image/png",
+      "created_at": "2026-12-07T21:25:20.53628+00:00",
+      "size_bytes": 2252484
+    },
+    {
+      "path": "content/e3c88051-6708-422f-88ae-bae680d36015.png",
+      "bucket": "site-assets",
+      "mime_type": "image/png",
+      "created_at": "2026-12-07T20:58:40.718061+00:00",
+      "size_bytes": 966083
+    },
+    {
+      "path": "content/ee408960-c696-4768-b0fe-dc670d17e850.png",
+      "bucket": "site-assets",
+      "mime_type": "image/png",
+      "created_at": "2026-11-25T11:33:37.744213+00:00",
+      "size_bytes": 1880783
+    },
+    {
+      "path": "content/fc6a5382-a0e9-4bf4-9539-f99b95bf59c2.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-12-07T10:00:37.109517+00:00",
+      "size_bytes": 240887
+    },
+    {
+      "path": "content/ff4ab60a-aa13-40e8-b45a-88b1dfa4f973.jpg",
+      "bucket": "site-assets",
+      "mime_type": "image/jpeg",
+      "created_at": "2026-11-29T09:56:47.954522+00:00",
+      "size_bytes": 190113
+    }
+  ],
+  "private_object_counts": null
+}
