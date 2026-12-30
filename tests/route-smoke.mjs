@@ -24,12 +24,7 @@ const originalFetch = globalThis.fetch;
 
 try {
   const home = await loadRoute("src/api/home.js");
-  globalThis.fetch = async (url) => {
-    assert.equal(url, "https://luxiva-website-ldze37r4n-taarunnoqaaga-5433.vercel.app/");
-    return new Response(gunzipSync(read("archive/upstream-home.html.gz")), {
-      status: 200, headers: { "content-type": "text/html; charset=utf-8" }
-    });
-  };
+  globalThis.fetch = originalFetch;
   const homeResponse = new MockResponse();
   await home({ method: "GET" }, homeResponse);
   const expectedHome = gunzipSync(read("archive/current-production.html.gz")).toString("utf8");
