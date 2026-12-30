@@ -1,8 +1,22 @@
-# Ayusokti website recovery
+# Ayusokti — source recovery and system backup
 
-This repository is the recovery source for the Ayusokti website. The current production site remains unchanged while the complete original source and supporting API files are being restored from Vercel deployments.
+This repository contains a structured recovery snapshot for the Ayusokti website and its connected backend. It is deliberately kept on the `recovery/source-inventory` branch and is **not configured as a production deployment source**.
 
-- `patches/product-image-clarity.css` removes the dark gradients over the admin-uploaded product image while preserving its layout and the single bottom order button.
-- The original live HTML was recovered from the Vercel deployment into a temporary recovery workspace; it has not yet been committed here.
+## Recovered and committed
+- Supabase public database schema snapshot for 17 tables (`docs/database-schema.json`). No customer/order/message rows were exported.
+- Human-readable table inventory (`docs/database-inventory.md`).
+- Supabase Edge Function source: `admin-api` (active version 43) and `steadfast-webhook` (active version 2), including their Deno import maps.
+- Website requirements and feature brief (`docs/website-requirements.md`).
+- System architecture and deployment-safety notes (`docs/architecture.md`).
+- Product image clarity CSS patch (`patches/product-image-clarity.css`).
 
-Do not deploy this repository until the complete site source, assets, API routes, and required environment variables have been restored and checked.
+## Still to recover before calling this a complete source mirror
+- Full public frontend HTML/source and its media assets.
+- Full Vercel serverless API route sources (`src/api/*`) and `src/vercel.json`.
+- Exact Vercel build/root settings and a names-only environment-variable inventory.
+- Supabase Storage bucket/object inventory and any other non-database assets.
+
+The currently working production website must remain untouched until those items are recovered, checked and tested in a Preview deployment.
+
+## Security
+Never commit real customer data, authentication credentials, Supabase service-role keys, Steadfast API keys/secrets, webhook tokens, or private environment-variable values. Keep only source code, schema metadata and documentation in Git.
