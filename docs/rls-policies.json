@@ -1,0 +1,150 @@
+{
+  "policies": [
+    {
+      "name": "Customers create own profile",
+      "roles": [
+        "authenticated"
+      ],
+      "table": "customer_profiles",
+      "using": null,
+      "schema": "public",
+      "command": "INSERT",
+      "permissive": "PERMISSIVE",
+      "with_check": "(( SELECT auth.uid() AS uid) = id)"
+    },
+    {
+      "name": "Customers read own profile",
+      "roles": [
+        "authenticated"
+      ],
+      "table": "customer_profiles",
+      "using": "(( SELECT auth.uid() AS uid) = id)",
+      "schema": "public",
+      "command": "SELECT",
+      "permissive": "PERMISSIVE",
+      "with_check": null
+    },
+    {
+      "name": "Customers update own profile",
+      "roles": [
+        "authenticated"
+      ],
+      "table": "customer_profiles",
+      "using": "(( SELECT auth.uid() AS uid) = id)",
+      "schema": "public",
+      "command": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "with_check": "(( SELECT auth.uid() AS uid) = id)"
+    },
+    {
+      "name": "Customers view own orders",
+      "roles": [
+        "authenticated"
+      ],
+      "table": "orders",
+      "using": "(( SELECT auth.uid() AS uid) = customer_id)",
+      "schema": "public",
+      "command": "SELECT",
+      "permissive": "PERMISSIVE",
+      "with_check": null
+    },
+    {
+      "name": "Public can submit orders",
+      "roles": [
+        "anon",
+        "authenticated"
+      ],
+      "table": "orders",
+      "using": null,
+      "schema": "public",
+      "command": "INSERT",
+      "permissive": "PERMISSIVE",
+      "with_check": "((customer_id IS NULL) OR (customer_id = ( SELECT auth.uid() AS uid)))"
+    },
+    {
+      "name": "partners read own commissions",
+      "roles": [
+        "authenticated"
+      ],
+      "table": "partner_commissions",
+      "using": "(partner_id = ( SELECT auth.uid() AS uid))",
+      "schema": "public",
+      "command": "SELECT",
+      "permissive": "PERMISSIVE",
+      "with_check": null
+    },
+    {
+      "name": "partners read own messages",
+      "roles": [
+        "authenticated"
+      ],
+      "table": "partner_messages",
+      "using": "(partner_id = ( SELECT auth.uid() AS uid))",
+      "schema": "public",
+      "command": "SELECT",
+      "permissive": "PERMISSIVE",
+      "with_check": null
+    },
+    {
+      "name": "partners create own withdrawals",
+      "roles": [
+        "authenticated"
+      ],
+      "table": "partner_withdrawals",
+      "using": null,
+      "schema": "public",
+      "command": "INSERT",
+      "permissive": "PERMISSIVE",
+      "with_check": "(partner_id = ( SELECT auth.uid() AS uid))"
+    },
+    {
+      "name": "partners read own withdrawals",
+      "roles": [
+        "authenticated"
+      ],
+      "table": "partner_withdrawals",
+      "using": "(partner_id = ( SELECT auth.uid() AS uid))",
+      "schema": "public",
+      "command": "SELECT",
+      "permissive": "PERMISSIVE",
+      "with_check": null
+    },
+    {
+      "name": "partners create own profile",
+      "roles": [
+        "authenticated"
+      ],
+      "table": "partners",
+      "using": null,
+      "schema": "public",
+      "command": "INSERT",
+      "permissive": "PERMISSIVE",
+      "with_check": "(id = ( SELECT auth.uid() AS uid))"
+    },
+    {
+      "name": "partners read own profile",
+      "roles": [
+        "authenticated"
+      ],
+      "table": "partners",
+      "using": "(id = ( SELECT auth.uid() AS uid))",
+      "schema": "public",
+      "command": "SELECT",
+      "permissive": "PERMISSIVE",
+      "with_check": null
+    },
+    {
+      "name": "partners update own profile",
+      "roles": [
+        "authenticated"
+      ],
+      "table": "partners",
+      "using": "(id = ( SELECT auth.uid() AS uid))",
+      "schema": "public",
+      "command": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "with_check": "(id = ( SELECT auth.uid() AS uid))"
+    }
+  ],
+  "captured_at": "2026-12-30"
+}
