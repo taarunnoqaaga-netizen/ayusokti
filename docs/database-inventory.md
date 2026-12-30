@@ -27,3 +27,12 @@ Snapshot captured 2026-12-30 from the connected Supabase project. Schema only; c
 - Row counts are not exported; this is a structural inventory, not a customer-data backup.
 - Orders include Steadfast identifiers/status, COD/payment status, referral and partner commission fields.
 - Site settings are stored as JSON values in store_settings.
+
+
+## Captured table row counts
+
+Aggregate counts captured on 2026-12-30 are in `table-row-counts.json`. Only counts are recorded; no order, client, customer-profile, support-message, partner-message or audit-log contents were exported.
+
+## Public product catalog
+
+The current `products` table had one active catalog entry at capture time. Its stored name is `Luxiva Herbal Wellness` and price is `1500.00`; this legacy name differs from the current Ayusokti branding. See `products.public.json`. The database was not modified as part of this backup.
