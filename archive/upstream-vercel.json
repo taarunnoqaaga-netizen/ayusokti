@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/track",
+      "destination": "/api/home"
+    },
+    {
+      "source": "/track/",
+      "destination": "/api/home"
+    },
+    {
+      "source": "/",
+      "destination": "/api/home"
+    }
+  ]
+}
