@@ -27,7 +27,7 @@ This branch is a structured recovery snapshot for the Ayusokti website and conne
 - Supabase Storage inventory: `supabase/storage.inventory.json`. At capture time, `site-assets` held 31 public image/video objects (42,955,505 bytes). SHA-256 checksums for all 31 downloaded assets are in `docs/storage-assets.sha256`. The private `support-chat` bucket had no objects at capture time.
 - Download and hash-verify public media: `python3 scripts/download-public-assets.py`. Files are saved under `restored-assets/`; the originals remain in Supabase Storage and the binary media is not duplicated in Git.
 - Extract archived pages locally: `sh scripts/restore-static-pages.sh`.
-- Website requirements, system architecture, Vercel route inventory, recovery instructions and environment variable names are in `docs/`.
+- Website requirements, system architecture, Vercel route/project inventory, validation results, recovery instructions and environment variable names are in `docs/`.
 
 ## Still incomplete — do not deploy this branch yet
 - Four Vercel route files are reconstructed from clipped source excerpts and verified live output, rather than recovered byte-for-byte. The homepage proxy output matches the production snapshot and all route smoke tests pass, but a code review and Preview deployment are still required.
