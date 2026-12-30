@@ -1,0 +1,21 @@
+/* Ayusokti product image clarity patch
+   Removes dark overlays from the uploaded product artwork.
+   Keeps the existing image sizing and the single bottom Order button. */
+#product.product-section {
+  background-image: var(--product-section-image, none) !important;
+  background-color: #050806;
+}
+#product.product-section::before {
+  background: transparent !important;
+}
+#product.product-section {
+  filter: none !important;
+}
+#product .product-info {
+  z-index: 2;
+}
+@media (max-width: 720px) {
+  #product.product-section::before {
+    background: transparent !important;
+  }
+}
