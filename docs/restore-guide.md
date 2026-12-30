@@ -34,7 +34,7 @@ This extracts the homepage, public verification page and a sample verification-l
 node tests/route-smoke.mjs
 ```
 
-This tests the homepage proxy transformation against the archived live HTML, the two verification pages, Bengali-digit phone normalization, and delegation to the recovered Supabase verification actions.
+This tests the self-contained homepage snapshot, the two verification pages, Bengali-digit phone normalization, and delegation to the recovered Supabase verification actions.
 
 See `docs/vercel-api-inventory.md` for which route files are exact source and which have been reconstructed from production output.
 
