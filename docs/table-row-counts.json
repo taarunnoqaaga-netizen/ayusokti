@@ -1,0 +1,23 @@
+{
+  "captured_at": "2026-12-30",
+  "scope": "Row counts only; no customer/order/chat/partner record contents exported.",
+  "rows": {
+    "orders": 5,
+    "clients": 11,
+    "partners": 2,
+    "products": 1,
+    "audit_logs": 185,
+    "order_events": 12,
+    "staff_profiles": 2,
+    "store_settings": 22,
+    "partner_messages": 0,
+    "support_messages": 7,
+    "customer_profiles": 7,
+    "verified_products": 1,
+    "partner_commissions": 0,
+    "partner_withdrawals": 0,
+    "support_conversations": 3,
+    "admin_bootstrap_tokens": 1,
+    "steadfast_webhook_events": 0
+  }
+}
