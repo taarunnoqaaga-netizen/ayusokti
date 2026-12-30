@@ -1,6 +1,6 @@
 # Ayusokti recovery guide
 
-This guide is for restoring the recoverable website snapshot and public media from the recovery branch. It does not deploy anything.
+This guide restores the recoverable source snapshot and public media. It does not deploy anything.
 
 ## 1. Get the recovery branch
 
@@ -12,13 +12,13 @@ git checkout recovery/source-inventory
 
 ## 2. Restore public Supabase media
 
-Python 3 is required. The media bucket is public, so the script uses only the project URL and does not need a service-role key.
+Python 3 is required. The media bucket is public, so the script needs only the project URL and no service-role key.
 
 ```sh
 python3 scripts/download-public-assets.py
 ```
 
-Assets are written to `restored-assets/site-assets/`. Their recorded SHA-256 values are in `docs/storage-assets.sha256`.
+Assets are saved under `restored-assets/site-assets/`. The script checks both recorded file sizes and SHA-256 hashes listed in `docs/storage-assets.sha256`.
 
 ## 3. Extract the archived website pages
 
@@ -26,16 +26,26 @@ Assets are written to `restored-assets/site-assets/`. Their recorded SHA-256 val
 sh scripts/restore-static-pages.sh
 ```
 
-This extracts the homepage, public verification page and a sample verification-link template. It is an output snapshot, not a replacement for the missing serverless source files.
+This extracts the homepage, public verification page and a sample verification-link template. The homepage is a rendered HTML snapshot, not the original authoring source.
 
-## 4. Database/backend recovery
+## 4. Check the recovered API routes
+
+```sh
+node tests/route-smoke.mjs
+```
+
+This tests the homepage proxy transformation against the archived live HTML, the two verification pages, Bengali-digit phone normalization, and delegation to the recovered Supabase verification actions.
+
+See `docs/vercel-api-inventory.md` for which route files are exact source and which have been reconstructed from production output.
+
+## 5. Database/backend recovery
 
 - Database structure and types: `docs/database-schema.json` and `supabase/database.types.ts`.
 - Applied SQL migrations: `supabase/migrations/`.
-- The initial admin bootstrap token hash was redacted from the recovered initial migration. Generate a new one-time bootstrap token when initializing a new environment; do not reuse the original hash.
-- Edge Function sources are under `supabase/functions/`. Configure their required environment variables in Supabase secrets, not in Git.
+- The initial admin bootstrap token hash was redacted. Generate a new one-time bootstrap token when initializing a new environment; do not reuse the old hash.
+- Edge Function sources are under `supabase/functions/`. Configure runtime values in Supabase secrets, not in Git.
 - Public site content is preserved in `supabase/store-settings.public.json`.
 
-## 5. Before any deployment
+## 6. Before any deployment
 
-The Vercel routes `home.js`, `product-verify.js`, `verify.js` and `verify-link.js` are not yet fully recovered as source files. The currently rendered pages are archived, but this branch is not a complete deployable mirror. Recreate or recover those routes, configure all environment variables, run a Preview deployment and test order submission, customer login, admin login, chat, courier webhooks and product verification before assigning a production domain.
+This recovery branch is not yet a validated deployable mirror. Confirm the original Vercel root/build settings, review the reconstructed API wrappers, configure all deployment secrets in Vercel/Supabase, run a Preview deployment, and verify order submission, customer/admin login, chat, courier webhooks and product verification before assigning any production domain.
