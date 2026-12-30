@@ -22,7 +22,7 @@ This branch is a structured recovery snapshot for the Ayusokti website and conne
 - Migration and security inventories: `docs/migrations-inventory.json`, `docs/security-advisories.md`.
 
 ### Media and recovery notes
-- Supabase Storage inventory: `supabase/storage.inventory.json`. At capture time, `site-assets` held 31 public image/video objects (about 42.96 MB). The private `support-chat` bucket had no objects returned in the inventory query.
+- Supabase Storage inventory: `supabase/storage.inventory.json`. At capture time, `site-assets` held 31 public image/video objects (42,955,505 bytes). SHA-256 checksums for all 31 downloaded assets are in `docs/storage-assets.sha256`. The private `support-chat` bucket had no objects returned in the inventory query.
 - Download public media locally: `python3 scripts/download-public-assets.py`. Files are saved under `restored-assets/`; they remain hosted in the original Supabase bucket and are not duplicated in Git.
 - Extract archived pages locally: `sh scripts/restore-static-pages.sh`.
 - Website requirements, system architecture, Vercel route inventory and environment variable names are in `docs/`.
