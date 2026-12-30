@@ -21,6 +21,7 @@ This branch is a structured recovery snapshot for the Ayusokti website and conne
 - Public database schema snapshot for 17 tables: `docs/database-schema.json`.
 - Generated TypeScript database types: `supabase/database.types.ts`.
 - RLS policy snapshot: `docs/rls-policies.json` and `docs/rls-policies.md`.
+- Public product catalog snapshot: `docs/products.public.json`; aggregate-only table row counts: `docs/table-row-counts.json`.
 - Migration and security inventories: `docs/migrations-inventory.json`, `docs/security-advisories.md`.
 
 ### Media and recovery notes
