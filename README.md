@@ -11,6 +11,7 @@ This branch is a structured recovery snapshot for the Ayusokti website and conne
 - Public content and branding settings: `supabase/store-settings.public.json` (22 settings).
 - Vercel routing/redirect configuration: `src/vercel.json`.
 - All five API handlers are now present in `src/api/`. `verify-link-check.js` is the exact recovered source. The other four are documented reconstructions; `home.js` now serves the archived production homepage without calling the old upstream deployment. See `docs/vercel-api-inventory.md`.
+- Legacy Admin dashboard snapshot and standalone recovery route are in `archive/admin-dashboard-current.html.gz` and `admin-recovery/`.
 - Repeatable offline route smoke tests: `node tests/route-smoke.mjs`.
 
 ### Supabase backend and database
