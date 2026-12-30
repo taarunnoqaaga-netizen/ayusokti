@@ -10,7 +10,7 @@ This branch is a structured recovery snapshot for the Ayusokti website and conne
 - Live verification page responses: `archive/live-api-snapshots/`.
 - Public content and branding settings: `supabase/store-settings.public.json` (22 settings).
 - Vercel routing/redirect configuration: `src/vercel.json`.
-- All five API handlers are now present in `src/api/`. `verify-link-check.js` is the exact recovered source. The other four are documented reconstructions; see `docs/vercel-api-inventory.md`.
+- All five API handlers are now present in `src/api/`. `verify-link-check.js` is the exact recovered source. The other four are documented reconstructions; `home.js` now serves the archived production homepage without calling the old upstream deployment. See `docs/vercel-api-inventory.md`.
 - Repeatable offline route smoke tests: `node tests/route-smoke.mjs`.
 
 ### Supabase backend and database
@@ -31,7 +31,7 @@ This branch is a structured recovery snapshot for the Ayusokti website and conne
 - Website requirements, system architecture, Vercel route/project inventory, validation results, recovery instructions and environment variable names are in `docs/`.
 
 ## Still incomplete — do not deploy this branch yet
-- Four Vercel route files are reconstructed from clipped source excerpts and verified live output, rather than recovered byte-for-byte. The homepage proxy output matches the production snapshot and all route smoke tests pass, but a code review and Preview deployment are still required.
+- Four Vercel route files are reconstructed from clipped source excerpts and verified live output, rather than recovered byte-for-byte. The self-contained homepage handler serves the exact production snapshot and all route smoke tests pass. A Vercel Preview build remains untested because the team reached its daily deployment API limit.
 - The complete original front-end authoring source/build configuration was not available; the rendered homepage snapshot is preserved in compressed form.
 - The 31 media binaries remain in Supabase Storage; the committed downloader restores and SHA-256-verifies them while the original bucket remains available.
 - Exact Vercel build/root settings and the full set of deployment secrets still need to be reconciled. Secret values are intentionally not stored in Git.
