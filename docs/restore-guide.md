@@ -45,6 +45,7 @@ See `docs/vercel-api-inventory.md` for which route files are exact source and wh
 - The initial admin bootstrap token hash was redacted. Generate a new one-time bootstrap token when initializing a new environment; do not reuse the old hash.
 - Edge Function sources are under `supabase/functions/`. Configure runtime values in Supabase secrets, not in Git.
 - Public site content is preserved in `supabase/store-settings.public.json`.
+- The non-customer-facing product catalog and aggregate row counts are documented in `docs/products.public.json` and `docs/table-row-counts.json`. The stored product name is legacy Luxiva; this snapshot intentionally preserves the database value and does not change it.
 
 ## 6. Before any deployment
 
