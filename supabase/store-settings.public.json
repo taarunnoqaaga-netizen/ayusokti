@@ -1,0 +1,119 @@
+{
+  "settings": {
+    "site_name": {
+      "value": "Ayusokti"
+    },
+    "site_tagline": {
+      "value": "Elite Libido Herbs"
+    },
+    "site_logo_url": {
+      "value": "https://tguzbulfnppqfwrqxgpg.supabase.co/storage/v1/object/public/site-assets/content/9a1f9142-3ecf-447d-84fc-84160eb9be3c.png"
+    },
+    "shipping_charge": {
+      "amount": 80
+    },
+    "site_hero_title": {
+      "value": "আনন্দের নতুন শুরু"
+    },
+    "site_favicon_url": {
+      "value": "https://tguzbulfnppqfwrqxgpg.supabase.co/storage/v1/object/public/site-assets/content/594e75d0-d4e7-4f16-b0a2-3fc9947cfdcd.png"
+    },
+    "site_ingredients": {
+      "value": [
+        {
+          "image": "https://tguzbulfnppqfwrqxgpg.supabase.co/storage/v1/object/public/site-assets/content/130b0e21-52fd-4aa4-8e4a-4faec061de0d.jpg",
+          "title": "কোরিয়ান জিনসেং",
+          "description": "শুক্রাণুর গুণমান ও পুরুষের প্রজননস্বাস্থ্য সহায়তায় সম্ভাব্য ভূমিকা।"
+        },
+        {
+          "image": "https://tguzbulfnppqfwrqxgpg.supabase.co/storage/v1/object/public/site-assets/content/d857992a-b7f9-4f0a-89e1-e740816dabad.jpg",
+          "title": "মাকা রুট",
+          "description": "যৌন ইচ্ছা ও আকাঙ্ক্ষা বৃদ্ধিতে সহায়ক।"
+        },
+        {
+          "image": "https://tguzbulfnppqfwrqxgpg.supabase.co/storage/v1/object/public/site-assets/content/52c490f8-688d-45eb-a5f9-66ffd8235a1b.jpg",
+          "title": "কস্তুরি",
+          "description": "লিঙ্গের উত্থান ও তা ধরে রাখার সক্ষমতা উন্নয়নে সহায়ক।"
+        },
+        {
+          "image": "https://tguzbulfnppqfwrqxgpg.supabase.co/storage/v1/object/public/site-assets/content/52eb9f22-8997-47b6-9d58-1e22aeae479a.jpg",
+          "title": "শিলাজিৎ",
+          "description": "শারীরিক সহনশীলতা ও কর্মক্ষমতা বৃদ্ধিতে সহায়ক।"
+        },
+        {
+          "image": "https://tguzbulfnppqfwrqxgpg.supabase.co/storage/v1/object/public/site-assets/content/fc6a5382-a0e9-4bf4-9539-f99b95bf59c2.jpg",
+          "title": "আরও ২৭টি ভেষজ ও প্রাকৃতিক উপাদান",
+          "description": "তাৎক্ষণিক যৌন উত্তেজনা, দ্রুত ইরেকশন, দীর্ঘস্থায়ী স্ট্যামিনা এবং দীর্ঘমেয়াদি Fertility Support—সবগুলো একসঙ্গে পাওয়া যায়।"
+        }
+      ]
+    },
+    "site_hero_eyebrow": {
+      "value": "প্রকৃতির ছোঁয়ায় প্রতিদিনের গর্জন"
+    },
+    "site_problem_cards": {
+      "value": [
+        {
+          "image": "https://tguzbulfnppqfwrqxgpg.supabase.co/storage/v1/object/public/site-assets/content/8e571e3d-6047-4f0d-9332-4212b3dbd4f2.png",
+          "title": "দ্রুত বীর্যপাত",
+          "subtitle": "যৌনমিলন শুরু হওয়ার অল্প সময়ের মধ্যেই বীর্যপাত হয়ে যাওয়া এবং নিয়ন্ত্রণ করতে অসুবিধা হওয়া।"
+        },
+        {
+          "image": "https://tguzbulfnppqfwrqxgpg.supabase.co/storage/v1/object/public/site-assets/content/8f38add3-4063-4f5a-be0f-8ad60f8f1971.png",
+          "title": "ইরেকশন সমস্যা",
+          "subtitle": "সঙ্গীর প্রতি যৌন ইচ্ছা থাকা সত্ত্বেও লিঙ্গ শক্ত না হওয়া বা উত্থান ধরে রাখতে না পারা।"
+        },
+        {
+          "image": "https://tguzbulfnppqfwrqxgpg.supabase.co/storage/v1/object/public/site-assets/content/6497e721-3339-4fa0-9d20-506be5008bee.png",
+          "title": "যৌন অতৃপ্তি",
+          "subtitle": "যৌনমিলনে প্রত্যাশিত তৃপ্তি না পাওয়া, ফলে  দাম্পত্য সম্পর্কে ৩য় বেক্তি চলে আসে ।"
+        },
+        {
+          "image": "https://tguzbulfnppqfwrqxgpg.supabase.co/storage/v1/object/public/site-assets/content/1a38b3d4-5ba4-40c0-8bb1-8a8c52d7c41c.jpg",
+          "title": "যৌন ওষুধের পার্শ্বপ্রতিক্রিয়া",
+          "subtitle": "কিছু যৌন ওষুধ সেবনের পর মাথাব্যথা, চোখ লাল হওয়া, মাথা ঘোরা বা অন্যান্য পার্শ্বপ্রতিক্রিয়া দেখা দেওয়া।"
+        }
+      ]
+    },
+    "site_problem_title": {
+      "value": "YOUR PROBLEM"
+    },
+    "site_hero_video_url": {
+      "value": "https://tguzbulfnppqfwrqxgpg.supabase.co/storage/v1/object/public/site-assets/content/da27e08e-6a67-4a7f-aca5-d58917190f75.mp4"
+    },
+    "site_solution_title": {
+      "value": "OUR SOLUTION"
+    },
+    "site_badge_care_label": {
+      "value": "◈ যত্নে প্রস্তুত"
+    },
+    "site_hero_description": {
+      "value": "বয়স যতই কম বা বেশি হোক না কেন সবার জন্যই কাজ করবে \nএবং সমস্যার সমাধান হবে একদম ভেতর থেকে।"
+    },
+    "site_solution_eyebrow": {
+      "value": "প্রকৃতি ও যত্নের সমন্বয়"
+    },
+    "site_badge_order_label": {
+      "value": "⌁ সহজ অর্ডার"
+    },
+    "site_problem_description": {
+      "value": "নিত্যদিনের কোন বিষয়গুলো আপনার স্বস্তিতে প্রভাব ফেলছে?"
+    },
+    "site_badge_selected_label": {
+      "value": "✧ সম্পূর্ণ প্রাকৃতিক উপাদান"
+    },
+    "site_problem_root_heading": {
+      "value": "মূল কারণ বুঝুন"
+    },
+    "site_solution_description": {
+      "value": "প্রকৃতির শক্তি, সচেতন জীবনের সঙ্গী"
+    },
+    "site_product_background_url": {
+      "value": "https://tguzbulfnppqfwrqxgpg.supabase.co/storage/v1/object/public/site-assets/content/e0909b09-3972-4604-ab2c-f08f62f5e6be.png"
+    },
+    "site_problem_root_description": {
+      "value": "জীবনযাপন, বিশ্রাম ও প্রতিদিনের অভ্যাস—সবকিছুই আপনার সামগ্রিক সুস্থতার অংশ।"
+    }
+  },
+  "captured_at": "2026-12-30",
+  "project_ref": "tguzbulfnppqfwrqxgpg"
+}
