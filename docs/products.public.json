@@ -1,0 +1,16 @@
+{
+  "captured_at": "2026-12-30",
+  "source": "Supabase public.products",
+  "records": [
+    {
+      "id": "e25f45b5-4b30-4670-a361-aec60f377838",
+      "name": "Luxiva Herbal Wellness",
+      "slug": "luxiva-herbal-wellness",
+      "description": "Herbal wellness product",
+      "price": "1500.00",
+      "is_active": true,
+      "created_at": "2026-11-24 21:29:53.526769+00"
+    }
+  ],
+  "note": "Captured as stored; the legacy Luxiva product name differs from the current Ayusokti site branding. No database values were changed."
+}
