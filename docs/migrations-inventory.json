@@ -1,0 +1,74 @@
+{
+  "captured_at": "2026-12-30",
+  "project_ref": "tguzbulfnppqfwrqxgpg",
+  "migrations": [
+    {
+      "version": "20261124210641",
+      "name": "create_public_orders"
+    },
+    {
+      "version": "20261124212953",
+      "name": "orders_clients_staff_courier_admin"
+    },
+    {
+      "version": "20261125193859",
+      "name": "sync_customer_profiles_to_admin_clients"
+    },
+    {
+      "version": "20261125200927",
+      "name": "add_customer_and_order_gps_locations"
+    },
+    {
+      "version": "20261125202745",
+      "name": "add_steadfast_webhook_receiver"
+    },
+    {
+      "version": "20261125215144",
+      "name": "customer_support_chat"
+    },
+    {
+      "version": "20261129193222",
+      "name": "partner_affiliate_program_base"
+    },
+    {
+      "version": "20261129193232",
+      "name": "partner_commission_order_and_withdrawal_logic"
+    },
+    {
+      "version": "20261129193402",
+      "name": "partner_dashboard_rpc_and_self_referral_guard"
+    },
+    {
+      "version": "20261129193408",
+      "name": "fix_partner_phone_normalization_regex"
+    },
+    {
+      "version": "20261129195827",
+      "name": "sync_customer_spend_after_order_total_update"
+    },
+    {
+      "version": "20261129200204",
+      "name": "validate_and_normalize_partner_bkash_numbers"
+    },
+    {
+      "version": "20261129201612",
+      "name": "partner_delivery_commission_sync"
+    },
+    {
+      "version": "20261129203212",
+      "name": "link_orders_to_customer_profiles"
+    },
+    {
+      "version": "20261129204005",
+      "name": "dynamic_partner_withdrawal_workflow"
+    },
+    {
+      "version": "20261129205430",
+      "name": "partner_verification_and_messaging"
+    },
+    {
+      "version": "20261129212035",
+      "name": "partner_first_referral_order_activation"
+    }
+  ]
+}
