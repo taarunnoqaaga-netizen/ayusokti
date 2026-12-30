@@ -44,6 +44,20 @@ try {
   assert.equal(verifyWrongMethod.code, 405);
   console.log("PASS public verification page and method guard");
 
+  const adminHome = await loadRoute("admin-recovery/api/home.js");
+  const adminResponse = new MockResponse();
+  await adminHome({ method: "GET" }, adminResponse);
+  assert.equal(adminResponse.code, 200);
+  assert.equal(
+    adminResponse.body,
+    gunzipSync(read("archive/admin-dashboard-current.html.gz")).toString("utf8")
+  );
+  assert.ok(adminResponse.body.includes("adminVerifyForm"));
+  const adminWrongMethod = new MockResponse();
+  await adminHome({ method: "POST" }, adminWrongMethod);
+  assert.equal(adminWrongMethod.code, 405);
+  console.log("PASS standalone admin dashboard snapshot and method guard");
+
   const verifyLink = await loadRoute("src/api/verify-link.js");
   const testToken = "00000000-0000-4000-8000-000000000000";
   const linkResponse = new MockResponse();
