@@ -3,7 +3,7 @@
 Validation run on 2026-12-30 using a fresh shallow clone of `recovery/source-inventory`.
 
 ## Repository checks
-- API route smoke suite: **5/5 passed**.
+- API route smoke suite: **6/6 passed**.
 - Python asset restore script: `py_compile` passed.
 - Static page restore shell script: `sh -n` passed.
 - Supabase migration files present: **17**.
@@ -16,6 +16,7 @@ Validation run on 2026-12-30 using a fresh shallow clone of `recovery/source-inv
 3. `verify-link.js`: injects the supplied token into the captured page template.
 4. `product-verify.js`: rejects an invalid number; normalizes Bengali digits and calls `public.product.verify`.
 5. `verify-link-check.js`: delegates to `public.product.verify.link`.
+6. `admin-recovery/api/home.js`: serves the captured Admin dashboard HTML; output matches `archive/admin-dashboard-current.html.gz` exactly and rejects non-GET/HEAD requests with 405.
 
 ## Production read-only checks
 
