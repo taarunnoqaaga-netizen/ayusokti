@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07120a"><title>Product Verify | Ayusokti">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -12%,#245e356b,transparent 48%),linear-gradient(160deg,#07120a,#050a07 70%);color:#f7f1df;font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}.top{width:min(100%,920px);padding:20px;margin:auto;display:flex;justify-content:space-between;align-items:center}.brand{font:700 20px Georgia,serif;color:#f1d58a;letter-spacing:.14em}.home{border:1px solid #d6ad5470;border-radius:99px;padding:8px 14px;color:#f1d58a;font-size:13px}
+main{width:min(100% - 32px,520px);margin:32px auto 60px}.card{padding:30px;border:1px solid #b88a4670;border-radius:22px;background:linear-gradient(145deg,#18251b,#0d160f);box-shadow:0 24px 80px #0008}
+.kicker{font-size:11px;letter-spacing:.18em;font-weight:700;color:#d5b46a}.seal{width:64px;height:64px;margin:18px auto;border:1px solid #d6ad54;border-radius:50%;display:grid;place-items:center;font-size:31px;color:#f1d58a;background:#142218}
+h1{text-align:center;color:#f4dda0;font-size:28px;margin:12px 0 8px}p{color:#cbd4c7;line-height:1.7;text-align:center}.field{display:block;margin-top:24px;color:#e8ddb9;font-size:13px}input{width:100%;margin-top:8px;padding:14px;border:1px solid #c59a3b77;border-radius:11px;background:#08110b;color:#fff;font-size:18px;outline:none}input:focus{border-color:#f1d58a;box-shadow:0 0 0 3px #d6ad5420}
+button{width:100%;margin-top:14px;border:0;border-radius:11px;padding:14px;background:linear-gradient(135deg,#f3d98e,#c3933e);color:#17190f;font-weight:700;font-size:15px;cursor:pointer}button:disabled{opacity:.6;cursor:wait}
+.result{margin-top:18px;padding:18px;border:1px solid #ffffff20;border-radius:13px;background:#ffffff08}.result[hidden]{display:none}.result h2{margin:0 0 8px;text-align:center;font-size:20px;color:#f4dda0}.result p{margin:6px 0;font-size:14px}.good{border-color:#6ca478}.bad{border-color:#d87970}.note{font-size:12px!important;color:#aebcae!important}
+.foot{text-align:center;color:#8e9a8e;font-size:12px;margin-top:22px}@media(max-width:480px){.card{padding:24px 18px}h1{font-size:24px}}
+</style></head><body><header class="top"><a class="brand" href="/">AYUSOKTI</a><a class="home" href="/">⌂ Home</a></header>
+<main><section class="card"><div class="kicker" style="text-align:center">OFFICIAL PRODUCT AUTHENTICITY CHECK</div><div class="seal">✧</div><h1>প্রোডাক্ট যাচাই করুন</h1><p>অ্যাডমিন-অনুমোদিত ফোন নম্বর দিয়ে যাচাই করুন আপনার Ayusokti প্রোডাক্ট।</p>
+<form id="verifyForm"><label class="field">Customer Mobile Number<input id="verifyPhone" type="tel" inputmode="tel" maxlength="16" placeholder="01XXXXXXXXX" required></label><button id="verifyButton" type="submit">Verify Product</button></form>
+<div class="result" id="verifyResult" hidden role="status" aria-live="polite"><h2 id="verifyTitle"></h2><p id="verifyMessage"></p><p class="note" id="verifyNote"></p></div>
+</section><div class="foot">Official Ayusokti Product Verification</div></main>
+<script>
+document.getElementById('verifyForm').addEventListener('submit',async e=>{
+ e.preventDefault();const button=document.getElementById('verifyButton'),result=document.getElementById('verifyResult');
+ button.disabled=true;button.textContent='যাচাই হচ্ছে…';result.hidden=true;
+ try{const response=await fetch('/api/product-verify',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({phone:document.getElementById('verifyPhone').value})});const data=await response.json();if(!response.ok)throw new Error(data.error||'Verification failed');
+ const good=data.status==='verified'&&data.verified===true;result.hidden=false;result.className='result '+(good?'good':'bad');
+ document.getElementById('verifyTitle').textContent=data.title|| (good?'এই প্রোডাক্টটি অরিজিনাল!':'এই প্রোডাক্টটি ভেরিফায়েড নয়!');
+ document.getElementById('verifyMessage').textContent=data.message||'';document.getElementById('verifyNote').textContent=data.note||'';
+ }catch(error){result.hidden=false;result.className='result bad';document.getElementById('verifyTitle').textContent='যাচাই করা যায়নি';document.getElementById('verifyMessage').textContent=error.message||'সার্ভিসে সমস্যা হয়েছে।';document.getElementById('verifyNote').textContent='কিছুক্ষণ পর আবার চেষ্টা করুন।';}
+ finally{button.disabled=false;button.textContent='Verify Product';}
+});
+</script>
+</body></html>
