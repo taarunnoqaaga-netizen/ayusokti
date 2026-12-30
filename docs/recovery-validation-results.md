@@ -11,7 +11,7 @@ Validation run on 2026-12-30 using a fresh shallow clone of `recovery/source-inv
 - Public Storage objects downloaded and verified by file size and SHA-256: **31/31**.
 
 ## API route smoke checks
-1. `home.js`: proxy transformation matches the archived production homepage HTML.
+1. `home.js`: decompresses and serves the homepage snapshot; output matches the archived production homepage byte-for-byte without an upstream network dependency.
 2. `verify.js`: output matches the captured production verification page; non-GET/HEAD returns 405.
 3. `verify-link.js`: injects the supplied token into the captured page template.
 4. `product-verify.js`: rejects an invalid number; normalizes Bengali digits and calls `public.product.verify`.
@@ -32,5 +32,8 @@ Requests were made after the GitHub recovery work. The product-verification POST
 
 No production deployment, alias assignment, database mutation, environment-variable edit, or project-setting change was made during these validation checks.
 
+## Preview deployment status
+A Vercel Preview deployment was requested from the recovery branch, but Vercel rejected the deployment creation with HTTP 402 because the team's daily deployment API quota (100 per day) had been reached. No preview deployment was created, and no production domain was touched.
+
 ## Remaining recovery limitations
-The four reconstructed routes are not byte-for-byte copies of their clipped original source. The original front-end authoring/build source and Vercel root/build settings remain unavailable from the connected metadata response. Review the reconstructions and perform a protected Preview deployment with the original settings before using this branch for production.
+The four reconstructed routes are not byte-for-byte copies of their clipped original source. The original front-end authoring/build source and Vercel root/build settings remain unavailable from the connected metadata response. The branch passes local smoke tests but requires a Vercel Preview build and review before it can be considered a verified deployable mirror.
