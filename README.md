@@ -4,12 +4,14 @@ This branch is a structured recovery snapshot for the Ayusokti website and conne
 
 ## Recovered and committed
 
-### Website
-- Compressed homepage + public verification page snapshots: `archive/static-page-snapshots.tar.gz` (homepage `index.html`, `verify-page.html`, and sample `verify-link-template.html`).
-- Additional compressed homepage snapshot: `archive/current-production.html.gz`.
+### Website and Vercel routes
+- Compressed homepage + public verification page snapshots: `archive/static-page-snapshots.tar.gz`.
+- Compressed current homepage and original upstream HTML snapshots: `archive/current-production.html.gz` and `archive/upstream-home.html.gz`.
+- Live verification page responses: `archive/live-api-snapshots/`.
 - Public content and branding settings: `supabase/store-settings.public.json` (22 settings).
 - Vercel routing/redirect configuration: `src/vercel.json`.
-- Exact Vercel verification-link check API source: `src/api/verify-link-check.js`.
+- All five API handlers are now present in `src/api/`. `verify-link-check.js` is the exact recovered source. The other four are documented reconstructions; see `docs/vercel-api-inventory.md`.
+- Repeatable offline route smoke tests: `node tests/route-smoke.mjs`.
 
 ### Supabase backend and database
 - Supabase Edge Function `admin-api` (active version 43), complete source and Deno import map.
@@ -22,18 +24,19 @@ This branch is a structured recovery snapshot for the Ayusokti website and conne
 - Migration and security inventories: `docs/migrations-inventory.json`, `docs/security-advisories.md`.
 
 ### Media and recovery notes
-- Supabase Storage inventory: `supabase/storage.inventory.json`. At capture time, `site-assets` held 31 public image/video objects (42,955,505 bytes). SHA-256 checksums for all 31 downloaded assets are in `docs/storage-assets.sha256`. The private `support-chat` bucket had no objects returned in the inventory query.
-- Download public media locally: `python3 scripts/download-public-assets.py`. Files are saved under `restored-assets/`; they remain hosted in the original Supabase bucket and are not duplicated in Git.
+- Supabase Storage inventory: `supabase/storage.inventory.json`. At capture time, `site-assets` held 31 public image/video objects (42,955,505 bytes). SHA-256 checksums for all 31 downloaded assets are in `docs/storage-assets.sha256`. The private `support-chat` bucket had no objects at capture time.
+- Download and hash-verify public media: `python3 scripts/download-public-assets.py`. Files are saved under `restored-assets/`; the originals remain in Supabase Storage and the binary media is not duplicated in Git.
 - Extract archived pages locally: `sh scripts/restore-static-pages.sh`.
-- Website requirements, system architecture, Vercel route inventory and environment variable names are in `docs/`.
+- Website requirements, system architecture, Vercel route inventory, recovery instructions and environment variable names are in `docs/`.
 
 ## Still incomplete — do not deploy this branch yet
-- Exact source for `src/api/home.js`, `src/api/product-verify.js`, `src/api/verify.js` and `src/api/verify-link.js` could not be fully exported because the deployment file-content response was truncated. Their current rendered page behavior is preserved in the page snapshots; `public.product.verify` is implemented inside the recovered Supabase `admin-api` function.
-- The 31 media binaries remain in Supabase Storage. The download script can restore public assets while the original bucket remains available.
-- Exact Vercel build/root settings and the complete set of deployment secrets still need to be reconciled. Secret values are intentionally not stored in Git.
+- Four Vercel route files are reconstructed from clipped source excerpts and verified live output, rather than recovered byte-for-byte. The homepage proxy output matches the production snapshot and all route smoke tests pass, but a code review and Preview deployment are still required.
+- The complete original front-end authoring source/build configuration was not available; the rendered homepage snapshot is preserved in compressed form.
+- The 31 media binaries remain in Supabase Storage; the committed downloader restores and SHA-256-verifies them while the original bucket remains available.
+- Exact Vercel build/root settings and the full set of deployment secrets still need to be reconciled. Secret values are intentionally not stored in Git.
 
 ## Security
-Never commit customer orders, customer profiles, private chat attachments, passwords, service-role keys, Steadfast API credentials, webhook tokens, or decrypted environment values. This repository currently contains source/schema/metadata and public website content only.
+Never commit customer orders, customer profiles, private chat attachments, passwords, service-role keys, Steadfast API credentials, webhook tokens, or decrypted environment values. This repository contains source, schema/metadata, and public website content snapshots only.
 
 ## Production safety
-The production website was restored to a previously verified working Vercel deployment. Keep it untouched until the remaining API route source is recovered or intentionally rewritten, the public media is restored/verified, and a full Preview test passes.
+The production website was restored to a previously verified working Vercel deployment. Do not point production to this recovery branch until the original app build configuration is confirmed and a full Preview test passes for orders, customer login, admin login, chat, courier webhooks and product verification.
