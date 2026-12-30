@@ -261,5 +261,13 @@
       "size_bytes": 190113
     }
   ],
-  "private_object_counts": null
+  "private_object_counts": {
+    "support-chat": 0
+  },
+  "public_object_count": 31,
+  "public_total_bytes": 42955505,
+  "notes": [
+    "Only public bucket object metadata is included; private support-chat filenames and content are excluded.",
+    "Public binary assets remain in Supabase Storage and can be restored with scripts/download-public-assets.py."
+  ]
 }
