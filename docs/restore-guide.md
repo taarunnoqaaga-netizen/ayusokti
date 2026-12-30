@@ -26,7 +26,7 @@ Assets are saved under `restored-assets/site-assets/`. The script checks both re
 sh scripts/restore-static-pages.sh
 ```
 
-This extracts the homepage, public verification page and a sample verification-link template. The homepage is a rendered HTML snapshot, not the original authoring source.
+This extracts the homepage, public verification page and a sample verification-link template. The homepage is a rendered HTML snapshot, not the original authoring source. The legacy Admin HTML snapshot can be extracted with `gzip -dc archive/admin-dashboard-current.html.gz > admin-dashboard.html`.
 
 ## 4. Check the recovered API routes
 
